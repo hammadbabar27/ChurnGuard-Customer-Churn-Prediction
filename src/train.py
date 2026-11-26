@@ -32,7 +32,7 @@ from src.reporting import (
 
 def log_mlflow(selected_name, best_params, cv_table, final_metrics, threshold, model):
     import mlflow
-    mlflow.set_tracking_uri("file:./mlruns")
+    mlflow.set_tracking_uri("sqlite:///mlflow.db")
     mlflow.set_experiment("ChurnGuard")
     with mlflow.start_run(run_name=f"{selected_name}-{datetime.now():%Y%m%d-%H%M%S}"):
         mlflow.log_param("selected_model", selected_name)
@@ -45,7 +45,19 @@ def log_mlflow(selected_name, best_params, cv_table, final_metrics, threshold, m
         selected_row = cv_table.loc[cv_table.model == selected_name].iloc[0]
         for key in ["accuracy_mean", "precision_mean", "recall_mean", "f1_mean", "roc_auc_mean", "pr_auc_mean"]:
             mlflow.log_metric(f"cv_{key}", float(selected_row[key]))
-        mlflow.sklearn.log_model(model, artifact_path="calibrated_model")
+        
+        mlflow.sklearn.log_model(
+            model,
+            name="calibrated_model",
+            skops_trusted_types=[
+                "numpy.dtype",
+                "sklearn.calibration._CalibratedClassifier",
+                "sklearn.calibration._SigmoidCalibration",
+                "xgboost.core.Booster",
+                "xgboost.sklearn.XGBClassifier",
+            ],
+        )
+
 
 
 def main():

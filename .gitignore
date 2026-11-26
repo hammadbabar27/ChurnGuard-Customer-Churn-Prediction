@@ -26,3 +26,7 @@ models/*.skops
 !models/.gitkeep
 
 # Keep reviewed evaluation reports and plots in Git; they are useful project evidence.
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
