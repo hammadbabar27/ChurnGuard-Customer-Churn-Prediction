@@ -1,0 +1,9 @@
+{
+  "rows_before_deduplication": 7043,
+  "duplicate_customer_ids": 0,
+  "duplicate_full_rows": 0,
+  "raw_totalcharges_blank": 11,
+  "source_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "rows_after_deduplication": 7043,
+  "churn_rate": 0.2653698707936959
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "holdout_row_index": 0,
+    "top_drivers": [
+      {
+        "feature": "Customer tenure",
+        "contribution": -1.035499855548842,
+        "direction": "reduces",
+        "explanation": "The customer's observed customer tenure pushes the model toward lower churn risk."
+      },
+      {
+        "feature": "Month-to-month contract flag",
+        "contribution": -0.5686445945338346,
+        "direction": "reduces",
+        "explanation": "The customer's observed month-to-month contract flag pushes the model toward lower churn risk."
+      },
+      {
+        "feature": "Average historical monthly charge",
+        "contribution": 0.43785079680150374,
+        "direction": "increases",
+        "explanation": "The customer's observed average historical monthly charge pushes the model toward higher churn risk."
+      }
+    ],
+    "predicted_churn_probability": 0.03622133493622791,
+    "predicted_label": "No Churn",
+    "actual_label": "No Churn"
+  },
+  {
+    "holdout_row_index": 1,
+    "top_drivers": [
+      {
+        "feature": "Customer tenure",
+        "contribution": 0.5148776002041996,
+        "direction": "increases",
+        "explanation": "The customer's observed customer tenure pushes the model toward higher churn risk."
+      },
+      {
+        "feature": "Month-to-month contract flag",
+        "contribution": 0.43113864318816925,
+        "direction": "increases",
+        "explanation": "The customer's observed month-to-month contract flag pushes the model toward higher churn risk."
+      },
+      {
+        "feature": "Average historical monthly charge",
+        "contribution": 0.36561624481604665,
+        "direction": "increases",
+        "explanation": "The customer's observed average historical monthly charge pushes the model toward higher churn risk."
+      }
+    ],
+    "predicted_churn_probability": 0.7241997290047122,
+    "predicted_label": "Churn",
+    "actual_label": "No Churn"
+  },
+  {
+    "holdout_row_index": 2,
+    "top_drivers": [
+      {
+        "feature": "Month-to-month contract flag",
+        "contribution": -0.5030861580499913,
+        "direction": "reduces",
+        "explanation": "The customer's observed month-to-month contract flag pushes the model toward lower churn risk."
+      },
+      {
+        "feature": "Online security: No",
+        "contribution": -0.22069163305517578,
+        "direction": "reduces",
+        "explanation": "The customer's observed online security: no pushes the model toward lower churn risk."
+      },
+      {
+        "feature": "Tech support: No",
+        "contribution": 0.16936093897471438,
+        "direction": "increases",
+        "explanation": "The customer's observed tech support: no pushes the model toward higher churn risk."
+      }
+    ],
+    "predicted_churn_probability": 0.05206608689069325,
+    "predicted_label": "No Churn",
+    "actual_label": "No Churn"
+  }
+]

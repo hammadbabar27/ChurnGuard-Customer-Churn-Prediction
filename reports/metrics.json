@@ -1,0 +1,140 @@
+{
+  "selected_model": "XGBoost (tuned)",
+  "threshold": 0.12344435233104199,
+  "threshold_validation_f2": 0.7559755419677598,
+  "best_xgboost_params": {
+    "model__subsample": 0.85,
+    "model__reg_lambda": 5.0,
+    "model__n_estimators": 350,
+    "model__min_child_weight": 1,
+    "model__max_depth": 3,
+    "model__learning_rate": 0.02,
+    "model__colsample_bytree": 0.7
+  },
+  "xgboost_random_search_best_recall": 0.7993200836820085,
+  "holdout": {
+    "accuracy": 0.6699787083037615,
+    "precision": 0.44052287581699345,
+    "recall": 0.9010695187165776,
+    "f1": 0.591747146619842,
+    "roc_auc": 0.8485804334909194,
+    "pr_auc": 0.6641052772316499,
+    "brier_score": 0.13519141335079565,
+    "log_loss": 0.41668707527255794,
+    "threshold": 0.12344435233104199,
+    "actual_churn_rate": 0.2654364797728886,
+    "predicted_churn_rate": 0.5429382540809085,
+    "false_negative_count": 37,
+    "false_positive_count": 428,
+    "confusion_matrix": [
+      [
+        607,
+        428
+      ],
+      [
+        37,
+        337
+      ]
+    ],
+    "classification_report": {
+      "No Churn": {
+        "precision": 0.9425465838509317,
+        "recall": 0.5864734299516908,
+        "f1-score": 0.7230494341870161,
+        "support": 1035.0
+      },
+      "Churn": {
+        "precision": 0.44052287581699345,
+        "recall": 0.9010695187165776,
+        "f1-score": 0.591747146619842,
+        "support": 374.0
+      },
+      "accuracy": 0.6699787083037615,
+      "macro avg": {
+        "precision": 0.6915347298339626,
+        "recall": 0.7437714743341342,
+        "f1-score": 0.657398290403429,
+        "support": 1409.0
+      },
+      "weighted avg": {
+        "precision": 0.8092911780278708,
+        "recall": 0.6699787083037615,
+        "f1-score": 0.6881970171890578,
+        "support": 1409.0
+      }
+    }
+  },
+  "majority_baseline_holdout": {
+    "accuracy": 0.7345635202271115,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5,
+    "pr_auc": 0.2654364797728886,
+    "brier_score": 0.2654364797728886,
+    "log_loss": 9.567300473761401,
+    "threshold": 0.5,
+    "actual_churn_rate": 0.2654364797728886,
+    "predicted_churn_rate": 0.0,
+    "false_negative_count": 374,
+    "false_positive_count": 0,
+    "confusion_matrix": [
+      [
+        1035,
+        0
+      ],
+      [
+        374,
+        0
+      ]
+    ],
+    "classification_report": {
+      "No Churn": {
+        "precision": 0.7345635202271115,
+        "recall": 1.0,
+        "f1-score": 0.8469721767594108,
+        "support": 1035.0
+      },
+      "Churn": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 374.0
+      },
+      "accuracy": 0.7345635202271115,
+      "macro avg": {
+        "precision": 0.36728176011355573,
+        "recall": 0.5,
+        "f1-score": 0.4234860883797054,
+        "support": 1409.0
+      },
+      "weighted avg": {
+        "precision": 0.539583565248446,
+        "recall": 0.7345635202271115,
+        "f1-score": 0.6221548636948121,
+        "support": 1409.0
+      }
+    }
+  },
+  "serialization": {
+    "joblib": {
+      "status": "success",
+      "path": "models\\churnguard_20261126_recall_weighted_xgboost_tuned.joblib"
+    },
+    "skops": {
+      "status": "success",
+      "path": "models\\churnguard_20261126_recall_weighted_xgboost_tuned.skops",
+      "untrusted_types_to_review_before_loading": [
+        "numpy.dtype",
+        "sklearn.calibration._CalibratedClassifier",
+        "sklearn.calibration._SigmoidCalibration",
+        "xgboost.core.Booster",
+        "xgboost.sklearn.XGBClassifier"
+      ]
+    },
+    "mlflow": {
+      "status": "failed",
+      "reason": "MlflowException(\"The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-filestore` tool migrates your existing data losslessly. See https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store for migration guidance. If the filesystem backend is required for your workflow, set `MLFLOW_ALLOW_FILE_STORE=true` to opt out of this exception.\")"
+    }
+  }
+}

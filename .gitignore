@@ -1,0 +1,28 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Data and experiment outputs
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+mlruns/
+logs/*.jsonl
+!logs/.gitkeep
+
+# Model binaries are generated locally. Force-add the deployment artifact only if you
+# intentionally want it in the deployment repository (never add secrets).
+models/*.joblib
+models/*.skops
+!models/.gitkeep
+
+# Keep reviewed evaluation reports and plots in Git; they are useful project evidence.

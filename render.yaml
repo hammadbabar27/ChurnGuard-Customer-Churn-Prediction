@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: churnguard-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: API_KEY
+        generateValue: true
+      - key: MODEL_PATH
+        value: models/churnguard_latest.joblib
+      - key: PREDICTION_LOG_PATH
+        value: logs/predictions.jsonl

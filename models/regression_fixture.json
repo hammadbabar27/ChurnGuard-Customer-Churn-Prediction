@@ -1,0 +1,28 @@
+{
+  "input": {
+    "gender": "Female",
+    "SeniorCitizen": 0,
+    "Partner": "Yes",
+    "Dependents": "No",
+    "tenure": 12,
+    "PhoneService": "Yes",
+    "MultipleLines": "No",
+    "InternetService": "Fiber optic",
+    "OnlineSecurity": "No",
+    "OnlineBackup": "Yes",
+    "DeviceProtection": "No",
+    "TechSupport": "No",
+    "StreamingTV": "Yes",
+    "StreamingMovies": "No",
+    "Contract": "Month-to-month",
+    "PaperlessBilling": "Yes",
+    "PaymentMethod": "Electronic check",
+    "MonthlyCharges": 75.0,
+    "TotalCharges": 900.0
+  },
+  "expected_probability": 0.6120426472030512,
+  "expected_label": "Churn",
+  "threshold": 0.12344435233104199,
+  "tolerance": 1e-06,
+  "training_date": "20261126"
+}
